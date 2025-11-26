@@ -1,0 +1,2 @@
+# VertorExercicio
+Vetores usando for.
